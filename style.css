@@ -99,6 +99,10 @@ ul {
 header {
     background-color: #F5F3FF;
     border-bottom: 1px solid #DDD6FF;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1;
 }
 
 .nav {
@@ -152,7 +156,7 @@ header {
 }
 
 .hero {
-    padding: 80px 0;
+    padding: 150px 0 80px;
 }
 
 .hero-img {
